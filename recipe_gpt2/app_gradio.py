@@ -1,0 +1,1 @@
+print('Gradio app launch')
